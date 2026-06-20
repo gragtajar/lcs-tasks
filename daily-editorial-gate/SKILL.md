@@ -115,6 +115,8 @@ Use the Master Drafting Prompt at `learncivicsense-workflow/03-prompts/claude-dr
 - Match the format from taxonomy: scenario (≤600 words), comparison (≤650), or rule (≤500).
 - Reproduce the cluster anchor's voice patterns exactly.
 - Include a TL;DR (3-4 one-line takeaways) in frontmatter.
+- **REQUIRED (2026-06-20 onward): include a `meta_description`** in frontmatter — 150-160 chars, keyword-rich, written in a third-person search-result-snippet register. It must NOT be a copy of a TL;DR bullet (the TL;DR is conversational and addresses the reader; meta_description summarises the article from outside it). Quote the YAML string.
+- **`tags` are SEO keywords now:** emit 4-8 lowercase kebab-case tags that are real search terms (a mix of topical and category), not 15 generic labels. They become the live site's JSON-LD `keywords` and per-tag `article:tag` meta.
 - Include 2 quiz questions, each with realistic distractors and sharp feedback. Source-cite at least one question.
 - Add 2-3 sources to frontmatter with SPECIFIC URLs (not homepage roots). Verify each URL exists before citing.
 - **CRITICAL: Verify every source title against the publisher's actual catalog.** Four fabricated-source-title incidents have been caught in manual review (online-001 CIS title, online-009 Alt News title, seaa-001 Misuse of Drugs Act, ukeu-005 VisitBritain Pub Etiquette Guide). If you cannot find a real publication matching the title you want to cite, find a different real source.
@@ -173,8 +175,9 @@ For each source, confirm the lesson's claim is consistent with what that source 
 
 ### Stage 8: Apply all fixes
 - Ensure `tldr:` field has 3-4 one-line takeaways
+- Ensure `meta_description:` is present (150-160 chars, third-person search-snippet register, NOT a copy of a TL;DR bullet). Add it if missing.
 - Replace ALL em-dashes (—, –, --) with commas, periods, semicolons, or parentheses (in body, frontmatter source titles, AND quiz options)
-- Trim body to fit format limit: scenario ≤600, comparison ≤650, rule ≤500
+- Trim body to fit format limit: scenario ≤600, comparison ≤650, rule ≤500. The word count covers ONLY the markdown body — `meta_description` and all other frontmatter are excluded from the body word count (meta_description is frontmatter, not body).
 - Break sentences over 30 words at natural punctuation
 - Apply voice corrections
 - Set `version: "v1.0"` (stays at v1.0 for first publish — quoted, v-prefix required), `last_updated: <today YYYY-MM-DD>`, `status: published`. Do NOT bump version on the first publish; bumps only happen on subsequent edits per the rules in `learncivicsense-workflow/05-editorial-checklists.md`.
