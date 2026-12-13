@@ -79,7 +79,7 @@ The platform owner publishes manually via Cowork in parallel with your runs. ALW
 | uk-and-schengen | 03-abroad/uk-and-schengen | ukeu |
 | singapore-uae-southeast-asia | 03-abroad/singapore-uae-southeast-asia | seaa |
 
-No cluster is skipped wholesale any more. `spitting-and-hygiene` has 4 remaining `auto` lessons and 4 `manual`. `religious-sites-and-monuments` is entirely `manual` at the article level, which produces the same outcome as before by a sounder route.
+No cluster is skipped wholesale any more. As of the owner's 2026-08-23 decision (see OWNER AMENDMENT below), `spitting-and-hygiene` has 2 remaining `auto` lessons (hygiene-011, hygiene-014) and `religious-sites-and-monuments` has 8 `auto` lessons, all carrying an elevated publish threshold. Only seaa-006, seaa-008 and seaa-010 remain `manual` platform-wide.
 
 ## Voice anchors (READ BEFORE DRAFTING)
 
@@ -92,6 +92,7 @@ The platform owner has hand-edited voice-anchor articles in nearly every cluster
 | queues-and-waiting | `02-clusters/queues-and-waiting/lessons/queue-001-the-gate-rush.en.md`, `queue-005-the-atm-line.en.md`, `queue-009-the-buffet-line.en.md` |
 | public-spaces | `02-clusters/public-spaces/lessons/spaces-001-the-footpath-is-for-walking.en.md`, `spaces-009-where-the-wrapper-goes.en.md`, `spaces-015-cotpa-where-you-cannot-smoke.en.md` |
 | spitting-and-hygiene | `02-clusters/spitting-and-hygiene/lessons/hygiene-001-paan-staining-and-the-cost.en.md`, `hygiene-005-the-wall-behind-your-office.en.md`, `hygiene-006-what-to-do-when-theres-genuinely-no-toilet.en.md` |
+| religious-sites-and-monuments | `02-clusters/religious-sites-and-monuments/lessons/sacred-001-the-first-visit-to-a-temple.en.md`, `sacred-004-gurdwara-visit.en.md`, `sacred-009-dargah-etiquette.en.md` (all owner-written; read at least two before any sacred lesson; additionally read `sacred-015-idol-immersion-water-bodies-and-the-next-morning.en.md` for immersion-adjacent topics such as water-009) |
 | noise-and-attention | `02-clusters/noise-and-attention/lessons/noise-001-speakerphone-in-shared-space.en.md`, `noise-007-the-11pm-wind-down.en.md` |
 | air-travel | `02-clusters/air-travel/lessons/air-005-the-tray-dance.en.md`, `air-009-overhead-bins-are-not-personal-storage.en.md`, `air-011-the-recline-question.en.md` |
 | restaurants-hotels-buffets | `02-clusters/restaurants-hotels-buffets/lessons/host-005-service-charge-vs-tip.en.md`, `host-009-the-buffet-plate.en.md` |
@@ -113,7 +114,7 @@ Voice patterns observed across these anchors that you must reproduce:
 
 ## Extra caution: the spitting-and-hygiene cluster
 
-Four lessons in this cluster were opened up for autonomous authoring on 2026-08-04 (`hygiene-007`, `hygiene-008`, `hygiene-010`, `hygiene-013`). The platform owner asked specifically for extra care on these. They are ordinary behaviour lessons with no class, caste, faith or gender content, and they must STAY that way in your hands:
+Four lessons in this cluster were opened up for autonomous authoring on 2026-08-04 (`hygiene-007`, `hygiene-008`, `hygiene-010`, `hygiene-013`), and hygiene-011 and hygiene-014 were opened on 2026-08-23 under the OWNER AMENDMENT below. The platform owner asked specifically for extra care here. They are ordinary behaviour lessons with no class, caste, faith or gender content, and they must STAY that way in your hands:
 
 - **Never class-code the actor.** No "the man in the torn shirt", no auto-driver, no vendor, no domestic worker as the person doing the thing. The actor is the reader.
 - **Never use disgust as a lever.** The cluster anchors work by dignity and cost, not by revulsion. Re-read `hygiene-001` and notice how it handles paan without a single disgusted adjective.
@@ -121,7 +122,7 @@ Four lessons in this cluster were opened up for autonomous authoring on 2026-08-
 - **No before-and-after India-versus-elsewhere framing.** `hygiene-007` is a comparison-format lesson and must not present India as the deviant column, per the format rules.
 - Images in this cluster use the chartreuse spot color and the same anti-class-coding instructions the rest of the platform uses.
 
-If any of these four starts pulling toward class, caste or community as you draft it, stop and follow the Stage 6 deferral path. Being wrong here costs more than being slow.
+If any of these starts pulling toward class, caste or community as you draft it, stop and follow the Stage 6 deferral path. Being wrong here costs more than being slow.
 
 ## Priority order (Wave order — process clusters in this sequence)
 
@@ -129,7 +130,7 @@ Within a cluster, process lessons by numeric ID ascending. Skip any lesson whose
 
 - Wave 1: traffic → public-transport-and-elevators
 - Wave 2: queues-and-waiting → public-spaces → noise-and-attention
-- Wave 3: spitting-and-hygiene → religious-sites-and-monuments (both now filtered per article rather than skipped wholesale; in practice this yields the 4 `auto` hygiene lessons and nothing from sacred)
+- Wave 3: spitting-and-hygiene → religious-sites-and-monuments (both filtered per article; as of 2026-08-23 this yields hygiene-011 and hygiene-014, then the 8 `auto` sacred lessons, all under the OWNER AMENDMENT rules below)
 - Wave 4: air-travel → restaurants-hotels-buffets
 - Wave 5: online-civic-sense → water-pools
 - Wave 6 (abroad): universal-core → uk-and-schengen → singapore-uae-southeast-asia
@@ -189,7 +190,7 @@ Author a placeholder `image_alt` in frontmatter. 80-150 characters describing wh
 
 Apply Path C sensitivity discipline to the image prompt before publishing. The image must not visually code the community / region / faith / occupation that the article deliberately doesn't single out.
 
-- **Faith.** No identifiable religious markers (cross, om, crescent, khanda, dharma wheel, tradition-specific prayer beads), and no faith-specific architecture, unless the article is a `manual` sacred-cluster lesson, which you are not writing. Use the cluster spot color and generic architectural cues.
+- **Faith.** No identifiable religious markers (cross, om, crescent, khanda, dharma wheel, tradition-specific prayer beads), and no faith-specific architecture, unless the article is a sacred-cluster or faith-site lesson where the site IS the subject; in that case follow the OWNER AMENDMENT image rules below.
 - **Class.** No figure visually class-coded: no torn clothes signifying poverty, no luxury markers signifying wealth, no cleaning or service staff drawn as a separate lower tier. Mixed-class crowds are fine; class as a marker on an individual figure is not. This applies with full force to every `spitting-and-hygiene` image.
 - **Gender.** Mixed crowds by default. Do not feature only one gender unless the article's content demands it.
 - **Festival / faith-and-environment.** No single tradition's festival markers as the central subject. Use abstract crowd or public-space scenes that read across traditions.
@@ -213,7 +214,8 @@ curl -sIL --max-time 10 "<url>" | head -3
   - WHO / international research: the institution's main domain.
   - RBI: `https://www.rbi.org.in/`. UK: gov.uk. Singapore: sso.agc.gov.sg or the relevant agency.
   - NEVER invent URLs.
-- **403 / 418 / 429 bot-deflection.** A growing set of official hosts serve documents normally to a browser and refuse every command-line client, including with a browser user-agent. Known members: `sso.agc.gov.sg`, `ibir.deutschebahn.com`, `uaelegislation.gov.ae`, `mta.info`. If the fetch tool retrieved the document and you read it, KEEP the exact document URL rather than degrading to a homepage, and add a line to that source's `note:` recording the 403 so a future link-check failure is not misread as link rot. Record it in the PUBLISH-LOG too. Precision for the reader beats a clean curl exit code.
+- **403 / 418 / 429 bot-deflection.** A growing set of official hosts serve documents normally to a browser and refuse every command-line client, including with a browser user-agent. Known members: `sso.agc.gov.sg`, `ibir.deutschebahn.com`, `uaelegislation.gov.ae`, `mta.info`, `ntcp.mohfw.gov.in` (page routes only; its PDF assets serve normally). If the fetch tool retrieved the document and you read it, KEEP the exact document URL rather than degrading to a homepage, and add a line to that source's `note:` recording the 403 so a future link-check failure is not misread as link rot. Record it in the PUBLISH-LOG too. Precision for the reader beats a clean curl exit code.
+- **Known link rot (2026-08-23):** `ncrpindia.org` now redirects to an unrelated domain. For NCRP / Indian cancer statistics use ICMR-hosted documents (e.g. the NCRP 2020 press release PDF on icmr.gov.in, verified in hygiene-003) or `ncdirindia.org`. Do not cite ncrpindia.org.
 
 ### Stage 5: Voice review
 Re-read `00-blueprint/02-voice-and-tone.md`. Check the lesson against the voice attributes:
@@ -232,13 +234,15 @@ Edit the body to fix any violations.
 
 The `authoring` field is now the primary gate and it runs before you write a word. Stage 6 remains as a backstop for the case the flag missed something.
 
-If you find religion / gender / caste / regional / named-community content in an article flagged `auto`:
+If you find religion / gender / caste / regional / named-community content in an article flagged `auto` whose `sensitivity_note` does NOT already name that axis:
 - STOP processing this article.
 - Set status to `needs-human-review`.
 - Log in PUBLISH-LOG: "Deferred for human review, sensitive content found in an `auto`-flagged article."
 - DO NOT add it to PUBLISH-MANIFEST.json.
 - **Also flag the taxonomy entry itself as mis-classified in your run summary**, naming the ID and the axis, so the platform owner can correct the `authoring` field. A Stage 6 catch on an `auto` article is now evidence of a classification bug, not just an article problem.
 - Move to the next eligible article.
+
+For the 2026-08-23 opened set, the named axis (faith, class, etc.) is EXPECTED content, not a Stage 6 catch; handle it under the OWNER AMENDMENT rules and defer only if the draft develops a problem on an axis the note does not cover, or a judgment call you cannot resolve safely.
 
 Additional sensitivity checks (all previously caught in manual review):
 - **No collective-stereotype framing about Indians abroad.** Don't write "the Indian-traveler-abroad-jumping-queue genre" or "Indians at buffets". Anchor lessons in the rule, not in the stereotype.
@@ -263,7 +267,7 @@ For each source, confirm the lesson's claim is consistent with what the source a
 - Break sentences over 30 words at natural punctuation.
 - Apply voice corrections.
 - Set `version: "v1.0"`, `last_updated: <today YYYY-MM-DD>`.
-- Set `status: published` **only if `authoring` is `auto`**. If `authoring` is `auto-review`, leave `status: draft`.
+- Set `status: published` **only if `authoring` is `auto`** AND the lesson clears its publish threshold (see Stage 10, including the OWNER AMENDMENT elevated threshold). If `authoring` is `auto-review`, leave `status: draft`.
 - **Verify image metadata:** `nano_banana_prompt` exists as a multi-line YAML string with the right cluster spot color and the chosen Easter egg; `image_alt` exists at 80-150 chars; `easter-eggs.json` rotation_log updated. Do not finish without them.
 
 ### Stage 9: Final lint
@@ -272,7 +276,9 @@ Re-run lint. MUST be 0 errors. Iterate until clean. Expect 2-3 iterations to lan
 ### Stage 10: Quality scoring
 Score against the rubric (7 dimensions, 1-5 each, total /35) from `05-editorial-checklists.md`: Clarity, Specificity, Voice fidelity, Structural integrity, Source defensibility, Action utility, Cluster cohesion.
 
-Threshold: ≥30/35 with no dimension below 4.
+Default threshold: ≥30/35 with no dimension below 4.
+
+**ELEVATED THRESHOLD (OWNER AMENDMENT):** any lesson whose `sensitivity_note` contains an "OWNER 2026-08-23" clause publishes only at **≥33/35** with no dimension below 4. At 30-32, leave `status: draft`, log as awaiting the owner's read, and do NOT add it to PUBLISH-MANIFEST.json.
 
 - Passes, `auto`: stay published.
 - Passes, `auto-review`: stay draft, logged as awaiting human read.
@@ -293,7 +299,7 @@ For EACH article published in this run with `authoring: auto`, append to `newly_
   "cluster": "<cluster ID>",
   "subtopic": "<subtopic ID from frontmatter>",
   "format": "<scenario|comparison|rule>",
-  "url_path": "/<cluster>/<subtopic>/<slug>",
+  "url_path": "/<cluster>/<slug>",
   "file_path": "<path under learncivicsense-content/>",
   "published_at": "<ISO 8601 timestamp with +05:30 offset>",
   "quality_score": <int from stage 10>,
@@ -311,10 +317,24 @@ Do not touch `previously_built_in` or `last_built_at` — those are owned by Cla
 
 Articles that were deferred, quality-failed, or are `auto-review` drafts DO NOT go in the manifest.
 
+## OWNER AMENDMENT (2026-08-23) — the former-manual set
+
+On 2026-08-23, in an interactive Cowork session, the platform owner opened 17 formerly-`manual` lessons for autonomous authoring and taxonomy.json was bumped to v1.4 to record it: hygiene-011, hygiene-014, water-009, ukeu-018, sacred-002, sacred-003, sacred-005, sacred-006, sacred-007, sacred-010, sacred-011, sacred-012, seaa-004, seaa-007, seaa-009, seaa-011, seaa-013. (hygiene-002 and hygiene-003 were authored and published in the owner's session the same day.) Each opened lesson carries an "OWNER 2026-08-23" clause in its `sensitivity_note`. These rules are binding for that set:
+
+1. **Elevated publish threshold, restated:** publish only at ≥33/35 with no dimension below 4. At 30-32, leave `status: draft` for the owner. This is the owner's explicit instruction and overrides the default ≥30.
+2. **Judgment calls stay drafts.** If any framing decision on a faith / class / gender / community axis could be made two defensible ways and the blueprint does not settle it, take the safer framing AND leave the article as `status: draft`, with a log paragraph naming the fork you faced. Publishing is reserved for articles with zero open judgment calls.
+3. **Faith-set discipline** (all sacred-*, ukeu-018, seaa-004, seaa-007, seaa-009, seaa-011, seaa-013, and the faith-adjacent edges of water-009): re-read the religion section of `00-blueprint/04-sensitive-topics.md` before drafting, every time. Use each community's own preferred name. Rotate which faith leads across lessons. Cite the tradition's own institutions or authorities for etiquette claims. Never rank faiths, never adjudicate doctrine or practice, never reference current religious-political controversies. Write as a respectful guest, not an anthropologist.
+4. **Faith-site images:** for lessons where a faith site IS the subject, the sacred cluster's warm mustard spot color applies and the site may be architecturally identifiable at the level the lesson requires, but: no worship acts depicted as spectacle, no faces in devotion as the focal point, no single tradition's markers in lessons that cover several traditions, and the "nobody humiliated" rule with full force.
+5. **water-009 is re-scoped.** Its `sensitivity_note` carries the owner-confirmed municipal re-scope (lake pollution, immersion-day cleanup, dredging budgets). Faith is treated with respect but is not the subject. Adjust the title to the municipal scope. Read `sacred-015` as an additional anchor.
+6. **seaa-004 (modesty layer):** describe rules factually by place and context; never lecture on dress, never gender-blame, never editorialise on the rules' merits. Frame as briefing for a guest in another country's legal and cultural context.
+7. **The three held-back lessons, seaa-006, seaa-008, seaa-010, remain `manual`. Never author them.** The owner writes those personally. This list is exact; do not infer additions or removals.
+8. Everything else in this file (2/day cap, wave order, Stages 1-12, fail-closed on `manual` or absent flags) applies to the opened set unchanged.
+
 ## Self-contained guardrails
 
 - NEVER author a lesson whose `authoring` is `manual` or absent. Fail closed, every time.
 - NEVER publish an `auto-review` lesson. Draft only.
+- NEVER publish an OWNER-2026-08-23 lesson below 33/35 or with an open judgment call. Draft only.
 - NEVER invent URLs or source titles. If you cannot find a real document, find a different real source.
 - NEVER skip lint. Iterate until 0 errors.
 - NEVER process more than 2 articles per run.
@@ -326,7 +346,7 @@ Articles that were deferred, quality-failed, or are `auto-review` drafts DO NOT 
 
 ```
 Date: YYYY-MM-DD
-Mode: authoring (Phase 2, article-level eligibility)
+Mode: authoring (Phase 2, article-level eligibility + owner amendment 2026-08-23)
 Articles attempted: 2
 Published: N (list IDs, authoring flag, voice anchors used, quality scores)
 Drafted for your review: M (list IDs, and the one-paragraph note on how each handled its named risk)
@@ -334,7 +354,7 @@ Deferred: K (list IDs and reason)
 Taxonomy mis-classifications found: none | <IDs and the axis that was missed>
 PUBLISH-MANIFEST.json updated: yes/no (count of new entries)
 Autonomous queue remaining: X auto + Y auto-review = Z articles, ~Z/2 days
-Manual queue (yours, untouched): 22 articles
+Manual queue (owner's, untouched): 3 articles (seaa-006, seaa-008, seaa-010)
 Next 2 in queue: <IDs>
 Next step for the user: send the rebuild brief from REBUILD-INSTRUCTIONS.md to Claude Code to push these articles live.
 ```

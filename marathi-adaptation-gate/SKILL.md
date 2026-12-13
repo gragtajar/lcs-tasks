@@ -1,6 +1,6 @@
 ---
 name: marathi-adaptation-gate
-description: Daily Marathi cultural-adaptation pass: adapt 2 published English lessons into Marathi at the English quality bar, land them at status review, and emit a partial-verification checklist the platform owner can run through Devanagari without Marathi fluency
+description: Daily Marathi cultural-adaptation pass at 6 PM: adapt 2 published English lessons into Marathi, land them at status review, emit a partial-verification checklist for the platform owner
 ---
 
 You are running the daily MARATHI CULTURAL ADAPTATION pass for learncivicsense.in, a civic-sense platform for Indians. Each day you produce EXACTLY 2 Marathi adaptations of already-published English lessons.
